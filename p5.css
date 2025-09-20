@@ -1,0 +1,30 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(142, 142, 239);
+    height: 100vh;
+}
+.countainer{
+    display: flex;
+    justify-content: center;
+   align-items: center;
+   min-height: 100vh;
+   min-width: 100px;
+}
+.empty{
+
+    background-color: rgb(6, 20, 128);
+    border: 1px solid #000;
+    padding: 90px;
+    width: 30%;
+    border-radius: 5px;
+    border: none;
+
+}
+#greeting{
+    text-align: center;
+}
